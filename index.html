@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJAT - Projecte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo-area">
+      <!-- Canvia la ruta del logo aquí -->
+      <img src="logo-ajat.png" alt="Logo AJAT" class="logo">
+      <span class="brand">AJAT</span>
+    </div>
+    <nav class="nav">
+      <button class="nav-toggle" id="navToggle">☰</button>
+      <ul class="nav-list" id="navList">
+<a href="index.html">Inici</a>
+<a href="memoria.html">Qui som?</a>
+<a href="video.html">Què fem?</a>
+<a href="poster.html">Fundadors
+</a>
+<a href="contacte.html">Contacte</a>
+
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- INICI -->
+    <section id="inici" class="section hero">
+  <video autoplay muted playsinline class="video-bg">
+    <source src="fons.mp4.mp4" type="video/mp4">
+  </video>
+      <div class="hero-content">
+        <h1>Projecte AJAT</h1>
+        <p>Future. Made Simple</p>
+        <a href="#memoria" class="btn-primary">Veure continguts</a>
+      </div>
+    </section>
+
+    <!-- MEMÒRIA DEL PROJECTE -->
+    <section id="memoria" class="section">
+      <div class="section-inner">
+        <h2>Memòria del projecte</h2>
+        <p>
+          El Projecte AJAT va néixer durant el curs 2025–2026 a l’INS Camí de Mar, quan tres estudiants vam decidir crear un projecte digital propi per aprendre disseny web i demostrar el que sabem fer.
+        <div class="card">
+          <h3>Descarregar memòria</h3>
+          <p>Aqui pots veure la nostra història</p>
+          <a href="origen_ajat.pdf" class="btn-pdf">DESCARREGAR PDF</a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- VÍDEO -->
+    <section id="video" class="section section-alt">
+      <div class="section-inner">
+        <h2>Vídeo del projecte</h2>
+        <p> 
+        <video width="640" controls>
+  <source src="video.MP4" type="video/mp4">
+</video>
+
+    </section>
+
+   <section id="poster" class="section">
+    <div class="section-inner">
+
+       <h2>Testimonis del projecte</h2>
+<p>Persones que han probat AJAT i comenten la seva experiencia a més del nostre logo per si el vols descarregar.</p>
+        <div class="poster-preview card" style="display:flex; gap:20px; width:100%;">
+
+    <!-- Vídeo a la izquierda -->
+<div class="poster-preview card" style="display:flex; width:100%; gap:20px;">
+
+    <!-- Vídeo 1 -->
+    <div style="flex:1;">
+        <video width="100%" controls>
+            <source src="gente.mp4" type="video/mp4">
+        </video>
+
+<!-- LOGO + BOTÓN -->
+<div style="margin-top:105px; display:flex; flex-direction:column; align-items:flex-start;">
+
+<h2>Aquí pots descarregar el nostre logo</h2>
+
+
+
+  
+  <!-- LOGO AJAT -->
+    <img src="logo-ajat.png" alt="AJAT" style="width:450px; margin-bottom:07px;">
+
+    <!-- BOTÓN DESCARGAR -->
+    <a href="logo-ajat.png" download
+       style="
+           background:#4da6ff;
+           color:white;
+           padding:10px 18px;
+           border-radius:8px;
+           text-decoration:none;
+           font-weight:bold;
+           font-size:0.95rem;
+       ">
+       Descargar AJAT
+    </a>
+
+</div>
+
+      </div>
+    
+
+    <!-- Vídeo 2 -->
+    <div style="flex:1;">
+        <video width="100%" controls>
+            <source src="lola.mp4" type="video/mp4">
+        </video>
+    </div>
+
+</div>
+
+    <!-- Espacio gris a la derecha (más ancho) -->
+    <div style="flex:1; background:#222; border-radius:10px;"></div>
+
+</div>
+
+
+                <!-- Espacio vacío para que mantenga el diseño -->
+                <div style="width:20%; height:20px;"></div>
+            </div>
+
+            <div class="poster-info">
+                <h3>&nbsp;</h3>
+                <p>&nbsp;</p>
+                <a href="#" class="btn-secondary" style="visibility:hidden;">Botón</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- CONTACTE / PEU -->
+    <section id="contacte" class="section section-alt">
+      <div class="section-inner">
+        <h2>Contacte</h2>
+        <p>Per a més informació sobre el projecte AJAT, pots contactar amb nosaltres o per la nostra app AJAT.</p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> balvarez1@inscamidemar.cat </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© AJAT · Future.Made simple.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

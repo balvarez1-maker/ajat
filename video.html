@@ -1,0 +1,90 @@
+<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>Vídeo - Projecte AJAT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <nav class="nav">
+    <button class="nav-toggle" id="navToggle">☰</button>
+    <ul class="nav-list" id="navList">
+      <li><a href="index.html">Inici</a></li>
+      <li><a href="memoria.html">Qui som?</a></li>
+      <li><a href="video.html">Què fem?</a></li>
+      <li><a href="poster.html">Fundadors</a></li>
+      <li><a href="contacte.html">Contacte</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="fem-cards-section">
+
+  <h1 class="fem-cards-title">Què fem?</h1>
+  <p class="fem-cards-subtitle">
+    Descobreix les àrees clau del projecte AJAT.
+  </p>
+
+  <div class="fem-cards-grid">
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <h2>Organització personal</h2>
+        </div>
+        <div class="flip-back">
+          <p>
+            Ajudem els joves a gestionar el seu temps, tasques i objectius d’una manera clara i eficient.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <h2>Treball en equip</h2>
+        </div>
+        <div class="flip-back">
+    <p>AJAT és un projecte col·laboratiu on:</p>
+    <p>Es reparteixen rols</p>
+    <p>Es prenen decisions conjuntes</p>
+    <p>Es resolen problemes reals</p>
+</div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <h2>Suport</h2>
+        </div>
+        <div class="flip-back">
+          <p>
+            Ajudem als joves amb la seva orientació cap al treball perquè sigui molt més fàcil per ells
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<script>
+  // Girar tarjeta al hacer clic
+  document.querySelectorAll('.flip-card').forEach(card => {
+    card.addEventListener('click', () => {
+      card.classList.toggle('flipped');
+    });
+  });
+</script>
+
+
+
+</body>
+</html>
+

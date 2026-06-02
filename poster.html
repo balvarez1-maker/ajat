@@ -1,0 +1,61 @@
+<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>Pòster - Projecte AJAT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <nav class="nav">
+    <button class="nav-toggle" id="navToggle">☰</button>
+    <ul class="nav-list" id="navList">
+      <li><a href="index.html">Inici</a></li>
+      <li><a href="memoria.html">Qui som?</a></li>
+      <li><a href="video.html">Què fem?</a></li>
+      <li><a href="poster.html">Fundadors</a></li>
+      <li><a href="contacte.html">Contacte</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <main class="fundadors-anim-section">
+
+  <h1 class="fundadors-title">Fundadors</h1>
+
+<div class="fundadors-container">
+
+<p class="fundadors-text">
+    Som els fundadors de AJAT<br>
+    Bruno Alvarez<br>
+    Zahir Aleuy<br>
+    Ilia Lashkevich
+</p>
+
+
+    <div class="fundadors-photo-wrapper">
+        <img src="fundadors.jpg" class="fundadors-photo">
+    </div>
+
+</div>
+
+</main>
+
+
+<script>
+const photo = document.querySelector('.fundadors-photo');
+
+document.addEventListener('mousemove', (e) => {
+  const x = (window.innerWidth / 2 - e.clientX) / 40;
+  const y = (window.innerHeight / 2 - e.clientY) / 40;
+  photo.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`;
+});
+</script>
+
+
+</body>
+</html>
+
